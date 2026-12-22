@@ -18,3 +18,6 @@
 
 # Modify hostname
 #sed -i 's/OpenWrt/P3TERX-Router/g' package/base-files/files/bin/config_generate
+sed -i 's/192.168.1.1/192.168.2.1/g' package/base-files/files/bin/config_generate
+[ -f package/base-files/luci2/bin/config_generate ] && sed -i 's/192.168.1.1/192.168.2.1/g' package/base-files/luci2/bin/config_generate
+sed -i '/helloworld/d;/nikki/d' package/base-files/files/etc/apk/repositories.d/distfeeds.list 2>/dev/null || true
